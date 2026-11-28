@@ -13,5 +13,5 @@ ENV PYTHONPATH=/workspace
 
 CMD ["jupyter", "notebook", "--ip=0.0.0.0", "--no-browser", \
      "--NotebookApp.allow_remote_access=True", "--allow-root", \
-     "--NotebookApp.allow_origin='https://colab.research.google.com'", \
+     "--NotebookApp.allow_origin=https://colab.research.google.com", \
      "--port=8888", "--NotebookApp.port_retries=0"]

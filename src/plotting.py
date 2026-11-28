@@ -113,7 +113,8 @@ def print_per_target_metrics(
     fig = plt.figure(figsize=(8, 4))
     sns.barplot(x="Joint", y="R2 Score", data=metrics_df, palette="viridis")
     plt.title("R2 Score per Joint")
-    plt.ylim(0, 1.0)
+    y_min = min(0.0, float(metrics_df["R2 Score"].min()) - 0.05)
+    plt.ylim(y_min, 1.0)
     _finalize_figure(fig, save_path=save_path, show=show)
     return metrics_df
 

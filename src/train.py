@@ -21,14 +21,6 @@ if __package__ is None or __package__ == "":
 from src.config import DATASET_PATH, FIXED_SEED, OUTPUT_PATH, ROBOT_CONFIGS, set_seeds
 from src.data import get_dataset_files, load_data, preprocess_data
 from src.models import run_nn_training, train_sklearn_models
-from src.plotting import (
-    display_table,
-    plot_error_distribution,
-    plot_hyperparameter_performance,
-    plot_pred_vs_actual,
-    plot_training_history,
-    print_per_target_metrics,
-)
 
 warnings.filterwarnings("ignore")
 
@@ -54,6 +46,15 @@ def run_experiment_for_robot(
     seed: int = FIXED_SEED,
 ) -> pd.DataFrame:
     """Run training, hyperparameter search, evaluation, and artifact export for one robot/version."""
+    from src.plotting import (
+        display_table,
+        plot_error_distribution,
+        plot_hyperparameter_performance,
+        plot_pred_vs_actual,
+        plot_training_history,
+        print_per_target_metrics,
+    )
+
     print(f"\n{'=' * 80}")
     print(f"STARTING EXPERIMENT: {robot_name} (Dataset {dataset_version})")
     print(f"{'=' * 80}\n")
@@ -233,6 +234,8 @@ def main() -> None:
     if args.no_show or not os.environ.get("DISPLAY"):
         import matplotlib
         matplotlib.use("Agg")
+
+    from src.plotting import display_table
 
     set_seeds(FIXED_SEED)
     print("Seed set to:", FIXED_SEED)
