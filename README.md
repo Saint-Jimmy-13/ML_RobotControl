@@ -24,8 +24,6 @@ Experiments cover three robotic arms across two dataset collections (`v1` and `v
 ├── Report/
 │   ├── 1872078_MLHW1.pdf       # Project report
 │   └── imgs/                   # Experiment figures used in the report
-├── docs/
-│   └── ML2025_HW1.pdf          # Course assignment specification
 ├── notebooks/
 │   └── robot_control.ipynb     # Full exploratory/training Jupyter notebook (with saved outputs)
 ├── src/
