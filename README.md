@@ -100,3 +100,10 @@ Running `python3 -m src.evaluate` loads the saved models and scalers from `Outpu
 - **Kinematic Redundancy** in the 6-DoF Reacher6 manipulator creates a one-to-many inverse mapping where multiple joint displacements produce the same end-effector displacement, causing MSE-trained supervised regression to average across valid solutions and degrade generalization.
 
 See [Report/1872078_MLHW1.pdf](Report/1872078_MLHW1.pdf) for the full experimental analysis.
+
+## License
+
+The source code, scripts, notebook, and report in this repository are licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
+
+The datasets in `Datasets/` were provided as part of the *Machine Learning (2025/26)* course at Sapienza University of Rome (Prof. Luca Iocchi) and remain subject to their original academic course terms.
+
